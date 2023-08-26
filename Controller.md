@@ -1,8 +1,9 @@
-# Controller
+# 48v 120 degree Brushless Motor Controller
 
-Lorem ipsum ....
-
-
+Starting annotating the controller leads with a lots of inspired guesswork
 
 
-![IMG_3673](https://github.com/muddychris/motors/assets/29089178/2d8e4315-a07f-4192-a998-1ad5d03f2670)
+
+![IMG_3675](https://github.com/muddychris/motors/assets/29089178/0e9c8219-34f8-45bc-831e-41ed40eee7e2)
+
+
