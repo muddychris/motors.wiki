@@ -8,7 +8,7 @@ We have 3 components, no documentation, no wiring diagram and no wiring loom. We
 
 ## Wiring loom
 
-It would be wise to assume that any wiring loom between the components may split out connections over multiple connections. For example, the throttle connector has 5 pins but the controller has only a 3 pin connector for the throttle.
+It would be wise to assume that any wiring loom between the components may split out connections over multiple connectors. For example, the throttle connector has 5 pins but the controller has only a 3 pin connector for the throttle.
 
 ## Throttle
 
