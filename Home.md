@@ -2,6 +2,11 @@
 
 We'll use this wiki to share and build up a body of knowledge of how to use the 48v hub motor, controller and throttle
 
+## Can you??
+
+... check if your controller and throttle match what I've shown here?
+_... contribute in any way_
+
 ## Current state of knowledge
 
 We have 3 components, no documentation, no wiring diagram and no wiring loom. We don't even have a example machine to reverse engineer from.
