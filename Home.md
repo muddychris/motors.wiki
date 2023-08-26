@@ -20,6 +20,7 @@ Q does the button interact with the throttle in anyway?
 
 Checks with an ohmmeter indicates that the throttle is not a simple variable resistor/potentiometer.
 Applying +5v to the red and black leads resulted in an output voltage close to 5v which did not change with rotation of the throttle.
+
 Q does the throttle generate a PWM output? (need an oscilloscope to prove this)
 
 
