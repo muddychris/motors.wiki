@@ -9,6 +9,8 @@ The low line is switched to ground to stop the motor drive circuit.
 The high line is switched to pack voltage (probably 48v) to light the brake light and to stop the motor drive circuit.
 Either (or both) brake lines will stop the motor.
 
+![brake lines](https://github.com/muddychris/motors/assets/29089178/c422a238-8348-4e74-a4b4-bd3052173b9f)
+
 ## Diagrams
 
 ![controller 1](https://github.com/muddychris/motors/assets/29089178/65ec3fb6-5692-4c1e-9a47-b7a6a67613d5)
