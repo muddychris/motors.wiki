@@ -14,6 +14,11 @@ The Green/Yellow/Blue wires with terminal connectors are the 3-phase outputs to 
 
 Q is this the +v input to the core electronics of the controller?
 
+## Error 
+
+The connector labelled "3 core motor?" at the bottom of the diagram should be labelled "3 core throttle"
+
+
 ## The controller
 
 ![IMG_3675](https://github.com/muddychris/motors/assets/29089178/0e9c8219-34f8-45bc-831e-41ed40eee7e2)
