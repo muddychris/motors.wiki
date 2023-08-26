@@ -6,7 +6,9 @@ We'll use this wiki to share and build up a body of knowledge of how to use the 
 
 ... check if your controller and throttle match what I've shown here?
 
-_... contribute in any way_
+... share your email address with me via text/WA if you feel this is appropriate?
+
+_... contribute in any way_?
 
 ## Current state of knowledge
 
