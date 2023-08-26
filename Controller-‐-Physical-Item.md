@@ -14,13 +14,11 @@ The Green/Yellow/Blue wires with terminal connectors are the 3-phase outputs to 
 
 Q is this the +v input to the core electronics of the controller?
 
-## Error 
-
-The connector labelled "3 core motor?" at the bottom of the diagram should be labelled "3 core throttle"
-
+## Throttle input
+I checked against a 250W controller with far fewer leads. This has only one 3 pin lead which has the same colour cables and connector as on the 1000W controller we're interested in.
+So I marked this with "**" and assume this is the throttle input
 
 ## The controller
-
-![IMG_3675](https://github.com/muddychris/motors/assets/29089178/0e9c8219-34f8-45bc-831e-41ed40eee7e2)
+![IMG_3677](https://github.com/muddychris/motors/assets/29089178/274d443f-63ff-43c6-84a0-bb685518ebc7)
 
 
