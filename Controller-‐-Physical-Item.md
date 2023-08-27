@@ -19,9 +19,9 @@ I checked against a 250W controller with far fewer leads. This has only one 3 pi
 So I marked this with "**" and assume this is the throttle input
 
 ## Next steps
-**_Based on the assumption above AND the assumption that the black and red leads on the throttle are 0v and +v supplies (don't know yet what voltage), I am going to use ohmmeter to see if -_**
-**_1) the 0v lead on the controller throttle input connects to the black motor feed_**
-**_2) the +v lead on the controller throttle input connects to the red lead with the spade connector_**
+Based on the assumption above AND the assumption that the black and red leads on the throttle are 0v and +v supplies (don't know yet what voltage), I am going to use ohmmeter to see if -
+1) the 0v lead on the controller throttle input connects to the black motor feed
+2) the +v lead on the controller throttle input connects to the red lead with the spade connector
 
 Update
 
