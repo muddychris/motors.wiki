@@ -1,6 +1,6 @@
 # 48v 120 degree Brushless Motor Controller
 
-Starting annotating the controller leads with a lots of inspired guesswork.
+Starting annotating the controller leads with a lots of inspired guesswork and empirical evidence.
 
 ## Motor supply and outputs
 
@@ -19,13 +19,13 @@ Is the +v input to the core electronics of the controller.
 
 ## Throttle input
 
-The centre pin of the throttle connector on the controller is connected to the 0v black lead of the motor connections.
+The centre pin (yellow) of the throttle connector on the controller is connected to the 0v black lead of the motor connections.
 When +48v is supplied to the Red spade connector and 0v to the Black terminal connector, the right most pin (red) of the throttle connector has +5v.
-
-![IMG_3694](https://github.com/muddychris/motors/assets/29089178/b88eff3d-a8b9-46e5-96c0-dce38f5c76e7)
-
+The third pin (green) must be the signal in.
 
 
 ## The controller
+
+![IMG_3694](https://github.com/muddychris/motors/assets/29089178/b88eff3d-a8b9-46e5-96c0-dce38f5c76e7)
 
 
